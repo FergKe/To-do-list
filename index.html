@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Task Manager</title>
+  </head>
+  <body>
+    <h1>Task Manager</h1>
+    <p>Enter your task here and it will get added to the list</p>
+    <div class="form">
+      <label for="task-name">Task Name</label>
+      <input
+        type="text"
+        name="task-name"
+        id="task-name"
+        placeholder="Enter Task Name Here"
+      />
+      <label for="finish-by">Finish by Date</label>
+      <input type="date" name="'finish-by" id="task-date" placeholder="" />
+      <label for="task-description">Task Description</label>
+      <textarea
+        name="task-description"
+        id="task-description"
+        placeholder="Enter Task Description Here"
+      ></textarea>
+      <button type="button" id="submit-btn">Submit</button>
+    </div>
+
+    <div>
+      <div id="button-container">
+        <button type="button" id="delete-btn" class="hidden">Delete</button>
+      </div>
+      <table id="table">
+        <thead>
+          <tr>
+            <th class="row1">Task Name</th>
+            <th class="row2">Finish by Date</th>
+            <th class="row3">Task Description</th>
+          </tr>
+        </thead>
+        <tbody id="task-table"></tbody>
+      </table>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
